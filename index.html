@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Don't Quit Legal</title>
+  <meta name="description" content="Legal documents for the Don't Quit mobile application.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050505;
+      --panel: #111111;
+      --text: #f5f0e8;
+      --muted: #c4b9a5;
+      --gold: #dfbd69;
+      --red: #ff3045;
+      --line: rgba(223, 189, 105, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.4rem, 8vw, 4.5rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    p {
+      color: var(--muted);
+      margin: 0 0 28px;
+      max-width: 62ch;
+    }
+
+    nav {
+      display: grid;
+      gap: 14px;
+      margin-top: 36px;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .link-card {
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 20px;
+      text-decoration: none;
+    }
+
+    .link-card strong {
+      display: block;
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .link-card span {
+      color: var(--muted);
+    }
+
+    .rule {
+      width: 100%;
+      height: 3px;
+      background: var(--red);
+      margin: 22px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Don't Quit</h1>
+    <div class="rule"></div>
+    <p>Legal documents for the Don't Quit mobile application, provided by Project Goldrush.</p>
+    <nav aria-label="Legal documents">
+      <a class="link-card" href="./privacy-policy.html">
+        <strong>Privacy Policy</strong>
+        <span>How Don't Quit accesses, uses, shares, protects, and retains information.</span>
+      </a>
+      <a class="link-card" href="./terms-of-use.html">
+        <strong>Terms of Use</strong>
+        <span>The terms that apply when using the Don't Quit mobile application.</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
